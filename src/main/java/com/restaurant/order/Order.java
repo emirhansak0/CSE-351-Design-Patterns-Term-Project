@@ -14,7 +14,8 @@ import java.util.concurrent.atomic.AtomicInteger;
 
 /**
  * Product in the Builder pattern, Context in the State pattern and Subject in the
- * Observer pattern. An order delegates its lifecycle behaviour to its current
+ * Observer pattern; also a Receiver for CancelOrderCommand and DeliverOrderCommand in the
+ * Command pattern. An order delegates its lifecycle behaviour to its current
  * {@link OrderState} and notifies attached {@link OrderObserver}s on every state change.
  * Instances can only be created through {@link OrderBuilder}.
  */

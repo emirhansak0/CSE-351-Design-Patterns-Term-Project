@@ -56,6 +56,10 @@ src/test/java/com/restaurant/
   command/CommandTest, observer/ObserverTest
 ```
 
+## Documentation
+
+The design documentation (UML class and sequence diagrams, pattern trade-offs, mapping table) is in [docs/CSE351_Design_Documentation.pdf](docs/CSE351_Design_Documentation.pdf).
+
 ## Notes
 
 - All money values use `BigDecimal`. All data is kept in memory; there is no database.

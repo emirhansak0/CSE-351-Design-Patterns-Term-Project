@@ -24,6 +24,7 @@ import java.util.List;
 import java.util.Scanner;
 
 /**
+ * Client in the Command pattern: creates and executes commands for the scripted demo.
  * Scripted end-to-end walkthrough of all five patterns, used for the video demo
  * ({@code java -jar target/restaurant.jar --demo}). Waits for Enter between steps.
  */
